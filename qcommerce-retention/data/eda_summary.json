@@ -1,0 +1,24 @@
+{
+  "cleaning_log": {
+    "raw_rows": 1067371,
+    "after_customer_id": 824364,
+    "after_cancellations_fees": 802966,
+    "after_qty_price": 802904,
+    "after_dedup": 776844
+  },
+  "customers": 5853,
+  "orders": 36600,
+  "date_min": "2009-12-01",
+  "date_max": "2011-12-09",
+  "median_AOV": 302.7,
+  "mean_orders_per_customer": 6.25,
+  "one_and_done_pct": 27.7,
+  "median_interorder_gap_days": 25.0,
+  "p90_interorder_gap_days": 135.0,
+  "revenue_total": 17081129.0,
+  "top10pct_customer_revenue_share": 63.9,
+  "retention_m1_avg": 21.0,
+  "retention_m3_avg": 21.7,
+  "retention_m6_avg": 17.9,
+  "retention_m12_avg": 18.3
+}

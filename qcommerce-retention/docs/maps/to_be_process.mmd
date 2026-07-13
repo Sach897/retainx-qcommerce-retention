@@ -1,0 +1,13 @@
+flowchart LR
+    A[Weekly scoring<br/>active base] --> B[Rank by<br/>churn prob x CLV]
+    B --> C{Targeting matrix cell}
+    C -->|High CLV / High risk| D[Concierge save<br/>GenAI brief + human call]
+    C -->|Med CLV / risk| E[Automated personalized nudge<br/>timed to personal gap]
+    C -->|Low CLV / High risk| F[Organic lifecycle only<br/>no paid offer]
+    C -->|High CLV / Low risk| G[Protect: service priority,<br/>zero discounts]
+    D & E & F & G --> H[10% holdout<br/>always-on]
+    H --> I[Measure incremental CM<br/>not open rates]
+    I --> J[Monthly retrain +<br/>drift monitor PSI]
+    J --> A
+    style D fill:#ffe3cc,stroke:#e8762c
+    style I fill:#dcefdc,stroke:#2e7d32

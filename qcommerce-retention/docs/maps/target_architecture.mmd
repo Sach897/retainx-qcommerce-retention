@@ -1,0 +1,27 @@
+flowchart TB
+    subgraph L1[1 · Sources]
+      s1[Orders/OMS] ; s2[App events] ; s3[Support tickets] ; s4[Campaign logs]
+    end
+    subgraph L2[2 · Data Platform]
+      lake[(Lakehouse)] --> fs[Feature Store<br/>18 features, weekly]
+    end
+    subgraph L3[3 · Model Layer]
+      m1[Churn model<br/>champion: logistic / challenger: XGB]
+      m2[CLV engine<br/>BG/NBD + GG]
+      m3[Offer bandit]
+      reg[Model registry + drift monitor]
+    end
+    subgraph L4[4 · Decision Layer]
+      rules[Targeting-matrix rules + budget caps]
+      consent[DPDP consent-tier filter]
+    end
+    subgraph L5[5 · Activation]
+      a1[Push / WhatsApp / in-app]
+      a2[GenAI services:<br/>Smart Basket · copy · copilot · briefs]
+      a3[Support desk]
+    end
+    L1 --> lake
+    fs --> m1 & m2 & m3
+    m1 & m2 & m3 --> rules --> consent --> L5
+    L5 -->|events + outcomes| lake
+    reg -.governs.-> m1 & m2 & m3

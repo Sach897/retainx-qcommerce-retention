@@ -1,0 +1,7 @@
+use_case,llm_cost_inr,infra_add_inr,benchmark,total_inr_per_interaction
+"Push/notification copy (batch, per msg)",0.021,0.05,vs human copywriter ~₹2-5/variant at scale,0.07
+Smart Basket suggestion (per session),0.132,0.15,retrieval + rules do heavy lifting; LLM composes,0.28
+Conversational reorder turn (WhatsApp),0.09,0.12,3-4 turns per order typical,0.21
+Support copilot (per ticket),3.528,2.6,vs ₹35-60 human handle-time cost/ticket,6.13
+Concierge-save brief (per customer),4.939,3.5,used only for top-right matrix cell (~tens/wk),8.44
+Complaint theme summarization (per 100 tickets),2.058,2.0,weekly batch job,4.06

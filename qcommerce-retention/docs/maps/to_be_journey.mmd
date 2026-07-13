@@ -1,0 +1,17 @@
+journey
+    title TO-BE Customer Journey — habit engine for orders 1-3
+    section First Order
+      Protection SLA, no silent substitution: 6: Customer, Ops
+      Instant goodwill credit on any miss: 6: Customer, SupportCopilot
+    section Day 2-3
+      Personalized Smart Basket seed arrives: 6: Customer, GenAI
+    section Personal-Gap Window
+      Reorder nudge at 1.5x own median gap: 5: Customer, NudgeEngine
+      Offer-free first, capped offer if risk rises: 5: Bandit
+    section Order 3 Milestone
+      Non-discount habit reward unlocked: 6: Customer, Loyalty
+    section Risk Drift
+      Model flags fade-out early: 5: ChurnEngine
+      High-CLV gets human concierge call: 6: Customer, GenAI, CRM
+    section Genuine Lapse (low CLV)
+      Organic lifecycle emails only: 3: CRM

@@ -1,0 +1,10 @@
+flowchart LR
+    A[Monthly MAU report pulled] --> B{Lapsed > 90 days?}
+    B -- yes --> C[Add to win-back list]
+    B -- no --> Z[No action]
+    C --> D[Uniform coupon blast<br/>same offer for all segments]
+    D --> E[Report open rate / CTR]
+    E --> A
+    style D fill:#ffe3cc,stroke:#e8762c
+    E -. no incrementality test .-> X[(Value destroyed:<br/>ROI ~0.7x)]
+    style X fill:#ffd6d6,stroke:#c00

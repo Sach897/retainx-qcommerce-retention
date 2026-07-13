@@ -1,0 +1,102 @@
+{
+  "metrics": {
+    "population": 2207,
+    "churn_rate": 0.236,
+    "cutoff": "2011-06-12",
+    "logit": {
+      "auc": 0.77,
+      "pr_auc": 0.476,
+      "lift@10%": 2.37
+    },
+    "xgboost": {
+      "auc": 0.778,
+      "pr_auc": 0.504,
+      "lift@10%": 2.24,
+      "lift@20%": 2.02
+    },
+    "kmeans": {
+      "silhouette_by_k": {
+        "3": 0.223,
+        "4": 0.21,
+        "5": 0.191,
+        "6": 0.2
+      },
+      "chosen_k": 3
+    }
+  },
+  "targeting_matrix_counts": {
+    "Low": {
+      "High": 712,
+      "Med": 575,
+      "Low": 191
+    },
+    "Med": {
+      "High": 15,
+      "Med": 93,
+      "Low": 174
+    },
+    "High": {
+      "High": 9,
+      "Med": 67,
+      "Low": 371
+    }
+  },
+  "targeting_matrix_clv": {
+    "Low": {
+      "High": 960807.0,
+      "Med": 145184.0,
+      "Low": 18176.0
+    },
+    "Med": {
+      "High": 8705.0,
+      "Med": 19809.0,
+      "Low": 15100.0
+    },
+    "High": {
+      "High": 17187.0,
+      "Med": 14395.0,
+      "Low": 23026.0
+    }
+  },
+  "kmeans_profiles": {
+    "0": {
+      "frequency": 5.09,
+      "monetary": 1580.07,
+      "aov": 316.62,
+      "recency_days": 90.53,
+      "avg_gap": 85.26,
+      "distinct_products": 74.06,
+      "rev_momentum": 0.62,
+      "order_rate_pm": 0.44,
+      "churn_prob": 0.400000006,
+      "clv_12m_cm": 200.91,
+      "n": 818
+    },
+    "1": {
+      "frequency": 19.19,
+      "monetary": 11008.76,
+      "aov": 588.99,
+      "recency_days": 27.73,
+      "avg_gap": 33.22,
+      "distinct_products": 204.68,
+      "rev_momentum": 181.86,
+      "order_rate_pm": 1.44,
+      "churn_prob": 0.0799999982,
+      "clv_12m_cm": 1355.53,
+      "n": 669
+    },
+    "2": {
+      "frequency": 4.35,
+      "monetary": 1534.83,
+      "aov": 350.08,
+      "recency_days": 38.37,
+      "avg_gap": 127.93,
+      "distinct_products": 70.19,
+      "rev_momentum": 474.47,
+      "order_rate_pm": 0.44,
+      "churn_prob": 0.400000006,
+      "clv_12m_cm": 210.0,
+      "n": 720
+    }
+  }
+}
